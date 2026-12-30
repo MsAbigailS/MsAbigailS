@@ -1,27 +1,15 @@
-👋 Hey there!
+# Hi, I’m Abigail 👋
 
-I'm a recent Computer Science grad from The University of Texas at Dallas — a proud first-generation college student and Terry Scholar — currently on the hunt for my next adventure in software development.
+I’m a founding engineer in San Francisco. I build B2B software with TypeScript, Python, and AWS. Previously, I led AI engineering at Happyverse, where I worked on real-time conversational agents and the tools behind them.
 
-I thrive on building creative, challenge-driven projects using **Python, JavaScript, and whatever other tools the job calls for**. I believe a strong developer isn't married to one language — it’s about **solving real problems** with the right tech, and writing clean, thoughtful code while doing it.
+I’m a first-generation college graduate, a Terry Scholar, and a computer science alum of The University of Texas at Dallas.
 
-🧠 Interests & Passions
+## What I build
 
-    🧪 Creative coding that blends tech with usability
-    
-    🌿 Botany nerd — I grow plants and projects in equal measure
+Most of my day-to-day engineering work lives in private repositories. Here you’ll find my [interactive portfolio](https://msabigails.github.io/), creative coding experiments, and hackathon projects.
 
-    🎮 Video game enthusiast (and occasional game dev)
+I’ve earned multiple hackathon awards, including first place overall at the Axxess Hackathon and two prizes at HackRice. [Explore selected awards](https://msabigails.github.io/#awards).
 
-    ⚙️ Hackathon addict: 8 wins and counting
+Away from the keyboard, I’m usually tending to my plants or playing a game. Occasionally I make one, too. 🌿🎮
 
-    🤖 Excited about AI and cutting-edge tech
-
-    ☕ Deeply committed to caffeine — some might call it a lifestyle choice
-
-💼 Currently...
-
-Looking to join a collaborative dev team where I can contribute, learn, and maybe even win a few more hackathons. If you're building something ambitious (and cool), I want in.
-
-🤫 But why so few commits?
-
-Let’s just say... most of my best work is in private repos, local folders, or fueled by caffeine at 3 AM and forgotten to be pushed. I’m working on that. 😅
+[Let’s talk engineering](https://www.linkedin.com/in/abigail-smith-computer-science)
