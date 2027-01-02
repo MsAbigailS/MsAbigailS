@@ -1,6 +1,6 @@
 # Hi, I’m Abigail 👋
 
-I’m a founding engineer in San Francisco. I spend most of my workday in private TypeScript and Python repos. Here on GitHub, you’ll find my hackathon projects and a few creative coding experiments.
+I’m a founding engineer in San Francisco. I spend most of my workday in private repos. Here on GitHub, you’ll find my hackathon projects and a few creative coding experiments.
 
 I have a soft spot for playful interfaces. Even the [name tag on my portfolio](https://msabigails.github.io/) has physics. Give it a tug.
 
